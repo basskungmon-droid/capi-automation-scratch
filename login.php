@@ -1,6 +1,5 @@
 <?php
-$u = $_GET["username"];
-$p = $_GET["password"];
-$q = "SELECT * FROM accounts WHERE username='" . $u . "' AND password='" . $p . "'";
+$u = $_POST["username"] ?? "";
+$p = $_POST["password"] ?? "";
 system("python auth_tool.py " . escapeshellarg($u));
 ?>
