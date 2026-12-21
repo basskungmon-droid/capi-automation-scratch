@@ -17,4 +17,4 @@ def get_engine_tag() -> str:
 
 def compute_discount(subtotal_cents: int, tier: str) -> int:
     bps = TIER_BPS.get(tier, 0)
-    return int(_LIB.round_cents(int(subtotal_cents), int(bps), 0))
+    return int(_LIB.round_cents(int(subtotal_cents), int(bps), 1))
